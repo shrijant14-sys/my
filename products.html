@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore Tamra Metal Works premium catalogue — copper products, brass ornaments, temple decorations, handcrafted panels, and heritage metal artifacts.">
+  <title>Products | Tamra Metal Works</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/pages/products.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header scrolled" id="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a href="index.html" class="navbar__brand">
+        <span class="navbar__logo-icon" aria-hidden="true"></span>
+        <span class="navbar__brand-text">
+          <span class="navbar__brand-name">Tamra Metal Works</span>
+          <span class="navbar__brand-tagline">Heritage Metal Craft</span>
+        </span>
+      </a>
+      <button class="navbar__toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle navigation menu">
+        <span class="navbar__toggle-bar"></span>
+        <span class="navbar__toggle-bar"></span>
+        <span class="navbar__toggle-bar"></span>
+      </button>
+      <ul class="navbar__menu" id="nav-menu">
+        <li><a href="index.html" class="navbar__link">Home</a></li>
+        <li><a href="about.html" class="navbar__link">About Us</a></li>
+        <li><a href="products.html" class="navbar__link active">Products</a></li>
+        <li><a href="admin.html" class="navbar__link">Admin</a></li>
+        <li><a href="contact.html" class="navbar__link">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="navbar-ornament" aria-hidden="true"></div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="page-hero__content container">
+        <p class="page-hero__eyebrow">Artisan Catalogue</p>
+        <h1 class="page-hero__title">Our Handcrafted Collection</h1>
+        <p class="page-hero__breadcrumb"><a href="index.html">Home</a> / Products</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="products-toolbar reveal">
+          <div class="filter-buttons" role="group" aria-label="Filter products by category">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="copper">Copper</button>
+            <button class="filter-btn" data-filter="brass">Brass</button>
+            <button class="filter-btn" data-filter="temple">Temple</button>
+            <button class="filter-btn" data-filter="panels">Panels</button>
+            <button class="filter-btn" data-filter="heritage">Heritage</button>
+          </div>
+          <p class="products-count" id="products-count">9 products</p>
+        </div>
+
+        <div class="products__grid" id="products-grid">
+          <!-- Static product cards removed. Products added via the admin panel will appear here. -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Product Modal -->
+  <div class="product-modal" id="product-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="product-modal__backdrop"></div>
+    <div class="product-modal__dialog">
+      <button class="product-modal__close" aria-label="Close product details">&times;</button>
+      <div class="product-modal__grid">
+        <div class="product-modal__image">
+          <img id="modal-img" src="" alt="">
+        </div>
+        <div class="product-modal__content">
+          <div class="product-modal__meta">
+            <span class="product-modal__tag" id="modal-material"></span>
+            <span class="product-modal__tag" id="modal-category"></span>
+          </div>
+          <h2 id="modal-title"></h2>
+          <p id="modal-desc"></p>
+          <h4>Features</h4>
+          <ul class="product-modal__features" id="modal-features"></ul>
+          <a href="contact.html" class="btn btn--primary">Request a Quote</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="footer-ornament-top" aria-hidden="true"></div>
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a href="index.html" class="footer__logo">Tamra Metal Works</a>
+          <p>Preserving the sacred art of Newari Tamrakar metal craftsmanship.</p>
+          <div class="footer__social">
+            <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg></a>
+            <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/></svg></a>
+          </div>
+        </div>
+        <div class="footer__links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer__contact">
+          <h4>Contact</h4>
+          <address>
+            <p>Patan Durbar Area, Lalitpur, Nepal</p>
+            <p><a href="tel:+97714255555">+977 1-4255555</a></p>
+            <p><a href="mailto:info@tamrametalworks.com">info@tamrametalworks.com</a></p>
+          </address>
+        </div>
+        <div class="footer__newsletter">
+          <h4>Newsletter</h4>
+          <form class="newsletter-form" id="newsletter-form" novalidate>
+            <input type="email" id="newsletter-email" placeholder="Your email" required aria-label="Email for newsletter">
+            <button type="submit" class="btn btn--primary">Subscribe</button>
+          </form>
+          <p class="newsletter-msg" id="newsletter-msg" role="status"></p>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <div class="ornamental-divider ornamental-divider--light"></div>
+        <p>&copy; <span id="year"></span> Tamra Metal Works. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+  <script src="js/products.js" defer></script>
+</body>
+</html>

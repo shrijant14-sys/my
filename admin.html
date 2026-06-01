@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Admin panel for adding products to Tamra Metal Works catalogue.">
+  <title>Admin Panel | Tamra Metal Works</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/layout.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header scrolled" id="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a href="index.html" class="navbar__brand">
+        <span class="navbar__logo-icon" aria-hidden="true"></span>
+        <span class="navbar__brand-text">
+          <span class="navbar__brand-name">Tamra Metal Works</span>
+          <span class="navbar__brand-tagline">Heritage Metal Craft</span>
+        </span>
+      </a>
+      <button class="navbar__toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle navigation menu">
+        <span class="navbar__toggle-bar"></span>
+        <span class="navbar__toggle-bar"></span>
+        <span class="navbar__toggle-bar"></span>
+      </button>
+      <ul class="navbar__menu" id="nav-menu">
+        <li><a href="index.html" class="navbar__link">Home</a></li>
+        <li><a href="about.html" class="navbar__link">About Us</a></li>
+        <li><a href="products.html" class="navbar__link">Products</a></li>
+        <li><a href="admin.html" class="navbar__link active">Admin</a></li>
+        <li><a href="contact.html" class="navbar__link">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="navbar-ornament" aria-hidden="true"></div>
+  </header>
+
+  <main id="main-content" class="section">
+    <div class="container" style="max-width: 840px;">
+      <div class="section-header" style="margin-bottom: 2rem;">
+        <span class="section-eyebrow">Catalogue Control</span>
+        <h1 class="section-title">Product Admin Panel</h1>
+        <div class="ornamental-divider"></div>
+      </div>
+
+      <form id="admin-product-form" class="contact-form" novalidate>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="product-name">Product Name</label>
+            <input id="product-name" name="name" type="text" required placeholder="e.g., Handcrafted Copper Pot">
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="product-price">Price</label>
+            <input id="product-price" name="price" type="text" required placeholder="e.g., Rs. 6,500">
+          </div>
+          <div class="form-group">
+            <label for="product-size">Size</label>
+            <input id="product-size" name="size" type="text" required placeholder="e.g., 18 inch">
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="product-image">Product Picture (upload)</label>
+            <input id="product-image" name="image" type="file" accept="image/*" required>
+            <p class="form-note">Choose an image file from your computer. It will be uploaded and embedded into the product entry.</p>
+            <img id="product-image-preview" alt="Preview" style="max-width:200px;display:none;margin-top:0.5rem;border:1px solid #eee;padding:4px;" />
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="product-category">Category</label>
+            <select id="product-category" name="category" required>
+              <option value="">Select a category</option>
+              <option value="copper">Copper</option>
+              <option value="brass">Brass</option>
+              <option value="temple">Temple</option>
+              <option value="panels">Panels</option>
+              <option value="heritage">Heritage</option>
+            </select>
+          </div>
+        </div>
+        <button type="submit" class="btn btn--primary">Add Product</button>
+        <p id="admin-message" role="status" aria-live="polite" style="margin-top: 1rem;"></p>
+      </form>
+
+      <section style="margin-top: 2.5rem;">
+        <h2 style="font-family: var(--font-display, 'Cormorant Garamond', serif); margin-bottom: 1rem;">Added Products</h2>
+        <div id="admin-products-list"></div>
+      </section>
+
+      <section style="margin-top: 2.5rem;">
+        <h2 style="font-family: var(--font-display, 'Cormorant Garamond', serif); margin-bottom: 1rem;">Categories</h2>
+        <div id="admin-categories-list"></div>
+        <form id="admin-category-form" style="margin-top:1rem;">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="new-category">Add Category</label>
+              <input id="new-category" name="name" type="text" placeholder="e.g., Copper" required>
+            </div>
+            <div class="form-group" style="align-self: end;">
+              <button type="submit" class="btn btn--primary">Add Category</button>
+            </div>
+          </div>
+        </form>
+      </section>
+    </div>
+  </main>
+
+  <script src="js/main.js" defer></script>
+  <script src="js/admin.js" defer></script>
+</body>
+</html>
